@@ -1,0 +1,8 @@
+{
+  "client_id": "https://chrisb4096-alt.github.io/jockey-oauth/oauth-client.json",
+  "client_name": "prime-agent-jockey",
+  "redirect_uris": ["http://localhost:53682/callback"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"]
+}
